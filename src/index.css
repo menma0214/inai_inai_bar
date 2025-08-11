@@ -23,7 +23,8 @@ html, body, #root, .wrap { height: 100%; margin: 0; }
 .bottom-btn {
   position: sticky;
   bottom: 10%;
-  left: 40%;
+  display: block;
+  margin: auto;
   width: 175px;
   padding: 18px 20px;
   font-size: 18px;
