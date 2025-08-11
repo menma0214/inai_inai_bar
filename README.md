@@ -67,3 +67,4 @@ export default tseslint.config([
   },
 ])
 ```
+# inai_inai_bar
